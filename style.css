@@ -1,0 +1,82 @@
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+}
+
+nav {
+    background: #222;
+    padding: 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+.logo {
+    margin-left: 10px;
+}
+
+/* Hero Section */
+.hero {
+    background: url('images/banner.jpg') center/cover;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* Books Section */
+.book-section {
+    padding: 30px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.book-card {
+    background: white;
+    width: 280px;
+    padding: 15px;
+    margin: 15px auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.book-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.read-btn {
+    background: #ffcc00;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.read-btn:hover {
+    background: #e6b800;
+}
+
+/* About & Contact */
+.content {
+    padding: 40px;
+    text-align: center;
+}
